@@ -1,0 +1,5 @@
+{
+  "name": "Stock AI - NSE Bullish Scanner",
+  "description": "An AI-powered tool to scan National Stock Exchange (NSE) stocks for bullish trading signals using technical analysis criteria like resistance breakouts, chart patterns, and smart money concepts.",
+  "requestFramePermissions": []
+}
